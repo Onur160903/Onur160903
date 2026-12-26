@@ -4,11 +4,11 @@ I'm an IT systems integration apprentice in Germany. I run a Proxmox homelab and
 
 ## [WupperMap](https://onur160903.github.io/WupperMap/)
 
-Two points on a street in Wuppertal are almost 110 metres apart. Is the road broken, or is it just straight?
+What happens when a road looks complete but a car can fall through it?
 
-I built a mobile map that checks how OpenStreetMap nodes connect and plots the terrain using open elevation data from NRW. Tap **Lücke simulieren** to remove a connection and see what changes.
+I built a 3D test scene using OpenStreetMap and open terrain data from NRW. The checker casts 251 rays at a road surface. Remove a section in the demo and five probes miss. You can run the same check in a terminal.
 
-[Try the map](https://onur160903.github.io/WupperMap/) · [Read the code](https://github.com/Onur160903/WupperMap) · [See the test runs](https://github.com/Onur160903/WupperMap/actions/workflows/checks.yml)
+[Try the map](https://onur160903.github.io/WupperMap/) · [Read the code](https://github.com/Onur160903/WupperMap) · [See the pull request](https://github.com/Onur160903/WupperMap/pull/1) · [See the test runs](https://github.com/Onur160903/WupperMap/actions/workflows/checks.yml)
 
 ## From my phone to a Git branch
 
