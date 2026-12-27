@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Onur · WupperMap</title>
+<style>
+@font-face{font-family:Archivo;src:url(../../Onur160903.github.io/archivo.woff2);font-weight:100 900}
+@font-face{font-family:Plex;src:url(../../Onur160903.github.io/ibm-plex-mono.woff2);font-weight:500}
+:root{--ink:#13161c;--paper:#f8f8f3;--blue:#214bee;--yellow:#ffef72}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:1680px;height:560px;position:relative;isolation:isolate;overflow:hidden;background:var(--paper);color:var(--ink);font:500 35px Archivo,sans-serif}
+.cover{position:absolute;inset:0 auto 0 0;width:755px;background:var(--paper)}
+.map{position:absolute;left:1120px;top:406px;width:1440px;transform:translate(-48.859%,-79.986%)}
+.brand,.title,.role,.pin,.north,.place{position:absolute}
+.brand{top:58px;left:72px;display:flex;align-items:center;gap:14px;letter-spacing:-.03em;font-weight:730}
+.brand img{width:56px}
+.title{font-size:247px;line-height:1;font-weight:825;letter-spacing:-.055em;top:152px;left:58px}
+.title span{color:var(--blue);margin-left:.018em}
+.role{left:76px;top:440px;font-size:48px;line-height:1;font-weight:555;letter-spacing:-.025em}
+.pin{top:406px;left:1120px}
+.pin svg{position:absolute;left:-42px;top:-146px;fill:none;stroke:var(--yellow);stroke-width:4}
+.pin b{background:var(--yellow);color:var(--ink);padding:11px 22px 14px;position:absolute;left:104px;bottom:69px;font-size:40px;font-weight:675;letter-spacing:-.04em}
+.pin em{display:block;font:500 29px/1.2 Plex;letter-spacing:-.04em;margin-top:3px}
+.north{top:44px;right:53px;color:white;font:500 25px/1 Plex;filter:drop-shadow(1px 2px 3px #091351);text-align:center}
+.north svg{display:block;margin-top:5px}
+.place{color:white;bottom:49px;right:58px;font:500 28px/1 Plex;letter-spacing:.03em;text-shadow:1px 2px 6px #091351}
+@media(max-width:1000px){
+  main{width:960px;height:520px}
+  .cover{width:471px}
+  .brand{left:31px;top:40px;font-size:39px}
+  .title{left:26px;top:148px;font-size:159px}
+  .role{left:39px;top:352px;white-space:pre-line;width:365px;font-size:49px;line-height:1.04}
+  .map,.pin{left:614px;top:385px}
+  .map{width:1290px}
+  .pin b{left:77px;bottom:89px;font-size:38px}
+  .pin em{font-size:34px}
+  .place{bottom:38px;right:37px;font-size:34px}
+  .north{right:39px;top:30px}
+}
+</style>
+</head>
+<body>
+<main>
+  <img class="map" src="../../Onur160903.github.io/wuppertal.webp" alt="">
+  <div class="cover"></div>
+  <div class="brand"><img src="../../Onur160903.github.io/mark.svg" alt="">onur160903</div>
+  <div class="title">Onur<span>.</span></div>
+  <div class="role">Systems integration</div>
+  <div class="place">WUPPERTAL</div>
+  <div class="pin">
+    <svg width="157" height="188" viewBox="0 0 157 188">
+      <path d="M66 122 149 39"/>
+      <circle cx="42" cy="146" r="34"/>
+      <circle cx="42" cy="146" r="13" fill="#ffef72" stroke="#13161c"/>
+    </svg>
+    <b>Hipkendahl<em>456.96 m</em></b>
+  </div>
+  <div class="north">N<svg width="32" height="42" viewBox="0 0 32 42"><path fill="white" d="M16 0 32 42 16 31 0 42Z"/></svg></div>
+</main>
+</body>
+</html>
