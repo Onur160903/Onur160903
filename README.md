@@ -4,11 +4,17 @@ I'm an IT systems integration apprentice in Germany. I run a Proxmox homelab and
 
 ## [WupperMap](https://onur160903.github.io/WupperMap/)
 
-What happens when a road looks complete but a car can fall through it?
+In a driving game, a road can look intact while a wheel falls through a gap in its collision mesh.
 
-I built a 3D test scene using OpenStreetMap and open terrain data from NRW. The checker casts 251 rays at a road surface. Remove a section in the demo and five probes miss. You can run the same check in a terminal.
+I built WupperMap to catch those gaps before a road goes into a game. It checks the centreline and both wheel tracks on **17,603 road sections** in Wuppertal using OpenStreetMap and terrain data from NRW.
 
-[Try the map](https://onur160903.github.io/WupperMap/) · [Read the code](https://github.com/Onur160903/WupperMap) · [See the pull request](https://github.com/Onur160903/WupperMap/pull/1) · [See the test runs](https://github.com/Onur160903/WupperMap/actions/workflows/checks.yml)
+On Hipkendahl, the original curve passed **0 of 12** simulated drives. I reshaped the curve while keeping all six protected points in place. The exported surface passed **12 of 12** drives across both directions, dry and wet conditions, and three target speeds.
+
+The results apply to WupperMap’s model. The curve still needs testing in a game engine.
+
+Run `node repair-batch.mjs --way 35111852` from the WupperMap repository to inspect all 12 comparisons.
+
+[Compare the curves](https://onur160903.github.io/WupperMap/reparatur.html?way=35111852) · [Read the code](https://github.com/Onur160903/WupperMap) · [See the tests](https://github.com/Onur160903/WupperMap/blob/main/repair.test.mjs) · [View test runs](https://github.com/Onur160903/WupperMap/actions/workflows/checks.yml)
 
 ## From my phone to a Git branch
 
