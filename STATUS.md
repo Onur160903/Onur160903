@@ -1,30 +1,17 @@
-# Profile status
+# Profile verification
 
-Updated: 2026-11-14
+27 December 2026
 
-## Scope
+This repository contains the English profile, a [German walkthrough](./README.de.md) and an original SVG banner. GitHub serves the profile from the default branch `codex/profile-setup`. The project repositories contain the runnable examples.
 
-Public profile presentation for Onur160903. This repository contains only newly authored public profile documentation. Existing project repositories are outside its scope.
+## Checked examples
 
-## Verified content
+- [WupperMap](https://github.com/Onur160903/WupperMap/tree/eb5c954f63623b87a92efd84f760baa55f78585b) stopped at 456.96 m at the front right wheel on the live page. Selecting **Nachher** showed contact at the nearest sample, 457.04 m. The 12-drive comparison covers the model only.
+- [RestoreLab](https://github.com/Onur160903/RestoreLab/tree/7361d23197bfd4ccea92b9e3d714a4e575e3cb8e) passed 15 Python and six Node.js tests in a fresh checkout. [Windows and Linux checks](https://github.com/Onur160903/RestoreLab/actions/runs/52091244014) passed. The deployed sample archives match the repository byte for byte.
+- [Pocket Chat Core](https://github.com/Onur160903/pocket-chat-core/tree/ad61985bab65724081c9d13f13ed47fab93db37d) passed 27 Java checks. The example blocked the second send and preserved the new draft when the first receipt arrived.
 
-- The profile text covers practical AI tools, agent workflows, reusable skills and developer tooling.
-- No credentials, personal contact details, private project files, external images or third-party statistics widgets are included.
-- There are no runtime dependencies or automated workflows.
+## Profile review
 
-## Validation
+All 16 distinct external links across the two guides returned HTTP 200. The GitHub Markdown preview with the local SVG fit 360 and 896 pixel viewports. The banner loads without third-party scripts or assets.
 
-- Passed the staged whitespace check with `git diff --cached --check`.
-- Reviewed both staged documents and confirmed the initial history contained no earlier project files before uploading.
-- Verified the published README on the live GitHub profile, including its heading and focus table.
-- Verified that the eight existing project repositories still show Private.
-
-## Published state
-
-Repository: https://github.com/Onur160903/Onur160903
-
-Default branch: `codex/profile-setup`. The initial documentation commit was pushed successfully, and the README is displayed at https://github.com/Onur160903.
-
-## Limits and next step
-
-No public project releases or expertise claims are implied. Add selected projects only after they are separately reviewed and approved for public release.
+To repeat the review, run `git diff --check` and preview the Markdown with `gh api markdown -F text=@README.md -f mode=gfm`. Open the [public profile](https://github.com/Onur160903) and follow the German walkthrough. After a project release, recheck both language versions against the current demos and refresh any test links that no longer describe the example.
