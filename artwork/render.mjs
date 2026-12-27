@@ -30,7 +30,12 @@ try {
     for (const compact of [false, true]) {
       const role = lang === 'de' && compact ? 'IT-System-\nintegration' : label;
       await page.setViewportSize(compact ? {width: 960, height: 520} : {width: 1680, height: 560});
-      const result = await page.evaluate(async ({lang, role, station, left, top}) => {
+      const result = await page.evaluate(async ({lang, role, station, left, top, trace}) => {
+        const {inspectWheels} = await import('../../Onur160903.github.io/radbild.mjs');
+        const lens = document.querySelector('.lens');
+        const frame = trace.frames[0];
+        const {points} = inspectWheels(lens, trace.track, [frame, frame], 0, -1);
+        if (points.length !== 4 || !points.every(([x,y]) => x > 0 && x < lens.clientWidth && y > 0 && y < lens.clientHeight)) throw Error('Wheel outside inset');
         document.documentElement.lang = lang;
         document.querySelector('.role').textContent = role;
         document.querySelector('.pin em').textContent = station + ' m';
@@ -47,7 +52,7 @@ try {
           size: [map.naturalWidth, map.naturalHeight],
           error: Math.hypot(bounds.left + bounds.width * left - pin.x, bounds.top + bounds.height * top - pin.y)
         };
-      }, {lang, role, station, left, top});
+      }, {lang, role, station, left, top, trace: traces[0]});
       assert.deepEqual(result.fonts, ['loaded', 'loaded']);
       assert.deepEqual(result.size, [2100, 1620]);
       assert(result.error < 0.1);
