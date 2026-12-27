@@ -13,16 +13,19 @@ Ich bin Onur und mache eine Ausbildung zum Fachinformatiker für Systemintegrati
 
 ## [WupperMap](https://github.com/Onur160903/WupperMap) · Würdest du diese Kurve ins Spiel übernehmen?
 
-1. [Starte den Radcheck](https://onur160903.github.io/WupperMap/radcheck.html?way=35111852). Das Auto hält bei **456,96 m**. Unter dem rechten Vorderrad fehlt die Straße. Der gelbe Punkt oben markiert die Stelle. Mit **3 s Anfahrt** siehst du die Fahrt bis zum Fehler.
-2. [Öffne den Fahrzeugtest](https://onur160903.github.io/WupperMap/fahrzeugtest.html?way=35111852&vehicle=sport&v=opening&limit=30&weather=dry). Von 13 Vorschlägen schafft nur die **öffnende Kurve** alle zwölf Referenzfahrten. Die ursprüngliche Kurve besteht keine.
-3. Vergleiche **Vorher**, **Gleicher Start** und **Neue Anfahrt**. In der Mitte ändert sich nur die Fahrbahn. Rechts beginnt die Messung 1,61 m versetzt. Vier Räder prüfen in einer Viertelsekunde zusammen 124-mal, ob die Straße unter ihnen liegt.
+[**Westkotter Straße in 3D fahren**](https://onur160903.github.io/WupperMap/fahrwelt.html?gap=1) · [Beide Fahrten im Video](https://github.com/Onur160903/WupperMap/releases/tag/v0.5.0) · [120 Fahrten vergleichen](https://onur160903.github.io/WupperMap/stadtwerk.html?modus=route)
 
-- **Referenz** · 67 → 99 → 124 Treffer
-- **Sportwagen** · 62 → 72 → 115 Treffer
+Ich habe eine Lücke in die Teststrecke geschnitten. Klick auf **Fahrt starten**. Beim Stopp nach **70,34 m** fehlt unter dem rechten Vorderrad die Straße. Wechsle am stehenden Wagen zwischen **Vorher** und **Nachher**. Mit geschlossener Lücke treffen alle vier Räder die Straße. Für eine neue Fahrt klickst du auf **Testlücke schließen**.
 
-**Der nächste Test im Spiel** gilt dem linken Vorderrad des Sportwagens. Dieses Rad verfehlt die Straße bei der neuen Anfahrt neunmal. Die anderen drei Räder treffen sie jedes Mal. Fahrt die Kurve im Spiel auf beiden Linien ab und beobachtet dieses Rad. Die Werte oben stammen aus dem Modell. Der Versuch im Spiel steht noch aus.
+Der gelbe Punkt auf der Karte zeigt eine andere Stelle. Am [Hipkendahl](https://onur160903.github.io/WupperMap/radcheck.html?way=35111852) verliert das rechte Vorderrad bei **456,96 m** den Kontakt. Eine weitere Kurve hilft dem Referenzwagen. Was passiert mit dem Sportwagen?
 
-Für deine eigene Straße gib im Radcheck einen Namen oder die OSM-Nummer ein. Wähle den passenden Abschnitt und lass das Auto bis zum nächsten Fehler fahren. Mit dem [Gebietstest](https://onur160903.github.io/WupperMap/gebiet.html?way=35111852&n=100) kannst du 100 Abschnitte rund um Hipkendahl auf einmal prüfen.
+| Sportwagen in der geänderten Kurve | Radkontakte in 250 ms |
+| --- | ---: |
+| [Mitte](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=0&xray=1) | 115 / 124 |
+| [60 cm rechts](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=60&xray=1) | 121 / 124 |
+| [70 cm rechts](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=70&xray=1) | 124 / 124 |
+
+[Schieb den Wagen selbst zur Seite](https://onur160903.github.io/#spur) oder [prüfe die ganze Strecke](https://onur160903.github.io/WupperMap/fahrwerk.html?mode=drive&vehicle=sport). Die Tabelle zeigt eine Viertelsekunde im Browsermodell. Als Nächstes will ich dieselben Fahrlinien im Spiel prüfen.
 
 ## [RestoreLab](https://github.com/Onur160903/RestoreLab) · Wo ist die Rekordrunde geblieben?
 
