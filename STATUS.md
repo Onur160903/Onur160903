@@ -2,7 +2,11 @@
 
 27 December 2026
 
-The [English profile](./README.md) and [German walkthrough](./README.de.md) lead with the portfolio and link to five independent repositories. The covers share the portfolio’s map and mark. Follow the yellow marker to the [sports car test](https://onur160903.github.io/WupperMap/fahrzeugtest.html?way=35111852&vehicle=sport&v=opening&limit=30&weather=dry). WupperMap needs to serve the vehicle test page for this link to work.
+The [English profile](./README.md) and [German walkthrough](./README.de.md) lead with the portfolio and link to five independent repositories. The covers share the portfolio’s map and mark. Follow the yellow marker to the [sports car test](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=60&xray=1). The yellow marker is on the original bend. The driving lines use the revised bend.
+
+## Wheel detail and driving demo · 27 December 2026
+
+The circular inset uses the four recorded probes from the first Hipkendahl frame, drawn by the portfolio’s `radbild.mjs`. The renderer checks all four centres, both typefaces and the map projection for desktop and mobile in both languages. The three sports car results in the profile come from the revised bend, recorded in [spur.json](https://github.com/Onur160903/Onur160903.github.io/blob/main/spur.json). To verify all 21 offsets with WupperMap and the portfolio checked out alongside this repository, run `node examples/spur.mjs --check` from the portfolio. The map pin marks the original failure. The [3D demonstration](https://onur160903.github.io/WupperMap/fahrwelt.html?gap=1) uses a separate artificial gap. Both are model experiments. The next comparison needs four wheel traces from the game.
 
 ## Rebuild the covers
 

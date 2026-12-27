@@ -13,9 +13,19 @@ I’m Onur, a systems integration apprentice in Germany. I build tools that let 
 
 ## [WupperMap](https://github.com/Onur160903/WupperMap) · Would you ship this bend?
 
-The yellow dot marks the spot where my [test car](https://onur160903.github.io/WupperMap/radcheck.html?way=35111852) first loses the road under its front right wheel. Of 13 proposed changes to Hipkendahl, one passes all 12 reference drives.
+[**Drive the Westkotter Straße in 3D**](https://onur160903.github.io/WupperMap/fahrwelt.html?gap=1) · [Watch both runs](https://github.com/Onur160903/WupperMap/releases/tag/v0.5.0) · [Inspect all 120 runs](https://onur160903.github.io/WupperMap/stadtwerk.html?modus=route)
 
-[Try the sports car on that same bend](https://onur160903.github.io/WupperMap/fahrzeugtest.html?way=35111852&vehicle=sport&v=opening&limit=30&weather=dry). On the new line the reference car finds road in **124 of 124** wheel checks. The sports car misses **nine**, all at the front left. That’s the wheel I’d watch next in the game. These are simulation results.
+I cut a gap into the test road. Press **Fahrt starten** and the replay stops at **70.34 m** as the front right wheel loses contact. Toggle **Vorher** and **Nachher** to check all four wheels without moving the car. For a fresh run, choose **Testlücke schließen**.
+
+The map above shows a different problem. On Hipkendahl, changing the bend helped the reference car. Would it help a sports car, too?
+
+| Sports car on the revised bend | Wheel contacts in 250 ms |
+| --- | ---: |
+| [Centre](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=0&xray=1) | 115 / 124 |
+| [60 cm right](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=60&xray=1) | 121 / 124 |
+| [70 cm right](https://onur160903.github.io/WupperMap/fahrwerk.html?vehicle=sport&dx=70&xray=1) | 124 / 124 |
+
+[Move the car yourself](https://onur160903.github.io/#spur) or [check the full drive](https://onur160903.github.io/WupperMap/fahrwerk.html?mode=drive&vehicle=sport). The table covers a quarter of a second in a browser model. My next test is to replay the same lines with an in-game car.
 
 ## [RestoreLab](https://github.com/Onur160903/RestoreLab) · Where did the lap record go?
 
