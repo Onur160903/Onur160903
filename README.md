@@ -1,26 +1,24 @@
 ![Onur · Systems integration apprentice](./assets/onur.svg)
 
-I’m Onur, an IT apprentice in Germany. I run a Proxmox homelab and build tools to find failures that are easy to miss. [Anleitung auf Deutsch](./README.de.md)
+I’m Onur, a systems integration apprentice in Germany. I build tools that help game developers and IT teams reproduce failures.
 
-## [WupperMap](https://github.com/Onur160903/WupperMap) · When a wheel loses contact
+**[Explore three interactive examples](https://onur160903.github.io/)** · [Anleitung auf Deutsch](./README.de.md)
 
-A road can look smooth while a wheel falls through it. On Hipkendahl in Wuppertal, the front right wheel loses contact **456.96 m** into the drive. The car stops there automatically. Select **Nachher** to inspect the same wheel on the revised curve.
+## [WupperMap](https://github.com/Onur160903/WupperMap) · Which bend should we test in the game?
 
-The original curve passed **0 of 12** simulated drives. The revised one passed **12 of 12** in WupperMap’s model. Testing in the game engine is still ahead.
+Scanning [100 road sections](https://onur160903.github.io/WupperMap/gebiet.html?way=35111852&n=100) flagged three failures and seven warnings. On [Hipkendahl](https://onur160903.github.io/WupperMap/radcheck.html?way=35111852), the front right wheel loses contact at **456.96 m**. The revised bend passed **12 of 12** model drives, up from zero.
 
-**[Watch the car stop](https://onur160903.github.io/WupperMap/radcheck.html?way=35111852)** · [See the 12-run test](https://github.com/Onur160903/WupperMap/blob/eb5c954f63623b87a92efd84f760baa55f78585b/repair.test.mjs#L133-L148) · [Run it locally](https://github.com/Onur160903/WupperMap#catch-a-wheel-losing-contact)
+In a [separate physics test](https://onur160903.github.io/WupperMap/physik.html?way=35111852), the wheels found road beneath them in **67/124** checks on the original and **124/124** on the revision. The starting points were 1.61 m apart. [Keeping the original start](https://onur160903.github.io/WupperMap/physik.html?way=35111852&same=1) brought the revision down to **99/124**. That’s the line to try in the game next.
 
-## [RestoreLab](https://github.com/Onur160903/RestoreLab) · Two ZIPs, one changed byte
+## [RestoreLab](https://github.com/Onur160903/RestoreLab) · All five files matched. Where did the record go?
 
-Both backups are **769 bytes**. One race lasts three laps, the other eight. Open `config/server.ini` in Backup C to see how a checksum catches the change. The Python tool restores your own small ZIPs to a temporary folder and checks the files it reads back.
+After a real restart of a local test service, the [older backup](https://onur160903.github.io/RestoreLab/?lang=en&run=stale#service) returned **83.420 s**. Only the latest backup preserved the **81.050 s** lap the service had acknowledged.
 
-**[Compare backups](https://onur160903.github.io/RestoreLab/?case=changed&lang=en)** · [Try the Python CLI](https://github.com/Onur160903/RestoreLab#run-a-restore-drill) · [Windows and Linux tests](https://github.com/Onur160903/RestoreLab/actions/workflows/checks.yml)
+## Three smaller tools
 
-## [Pocket Chat Core](https://github.com/Onur160903/pocket-chat-core) · What if the receipt arrives late?
-
-You tap Send, lose your connection and start typing the next message. This Java library blocks a second send while the first is unresolved. When its receipt arrives, your **new draft survives**.
-
-**[Run the example](https://github.com/Onur160903/pocket-chat-core#run-locally)** · [Read the 27 checks](https://github.com/Onur160903/pocket-chat-core/blob/main/tests/ReliabilityTests.java)
+- [Pocket Chat Core](https://github.com/Onur160903/pocket-chat-core#run-locally) blocks a second send after a timeout and preserves your new draft when the receipt arrives late.
+- [LoopWatch](https://github.com/Onur160903/LoopWatch#schnellstart) tracks three local HTTP services through a six-second map outage.
+- [NetCheck](https://github.com/Onur160903/NetCheck#schnellstart) compares network checks before and after a reconnect without recording IP addresses or hostnames in the report.
 
 <details>
 <summary>Inside my homelab</summary>
